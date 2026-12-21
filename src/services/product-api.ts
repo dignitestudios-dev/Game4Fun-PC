@@ -2,7 +2,7 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 import Cookies from "js-cookie";
 
 const baseQuery = fetchBaseQuery({
-  baseUrl: "https://api.game4funpcs.com",
+    baseUrl: process.env.NEXT_PUBLIC_API_URL || "https://api.game4funpcs.com", 
   // baseUrl: "http://3.150.169.176/",
   prepareHeaders: (headers) => {
     if (Cookies.get("token")) {

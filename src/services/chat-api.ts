@@ -4,7 +4,7 @@ import Cookies from "js-cookie";
 export const chatApi = createApi({
   reducerPath: "chatApi",
   baseQuery: fetchBaseQuery({
-    baseUrl: "https://api.game4funpcs.com", 
+     baseUrl: process.env.NEXT_PUBLIC_API_URL || "https://api.game4funpcs.com", 
     // baseUrl: "http://localhost:8000", // 👈 uncomment this for local testing
     prepareHeaders: (headers) => {
       if (Cookies.get("token")) {

@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const NEWSLETTER_SCRIPT_URL =
-  process.env.NEWSLETTER_SCRIPT_URL ||
-  "https://script.google.com/macros/s/AKfycbySRh-Ut0cm34I6VIhyhpzEkoa1KuLZLbUmyV4f9n-TuLGEyOOSImzaZSm3btlTBOSP/exec";
+  process.env.NEWSLETTER_SCRIPT_URL!
 
 export async function POST(req: NextRequest) {
   try {
